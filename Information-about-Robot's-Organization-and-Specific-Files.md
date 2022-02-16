@@ -1,4 +1,4 @@
-### Robot Organization
+## Robot Organization
 Subsystem: The different parts of a robot (ex: Arm, Swerve, etc.) For more info, check out https://docs.wpilib.org/en/stable/docs/software/commandbased/subsystems.html
 
 Command: They're things that perform functions. For more info, check out https://docs.wpilib.org/en/stable/docs/software/commandbased/commands.html
@@ -17,5 +17,9 @@ Utility: Other things that are needed for the code. (Don't really know)
 
 Vendor Deps: 
 
-### Specific Files
-.gitignore: It tells GitHub what files to ignore when committing to the GitHub repository.
+## Specific Files
+.gitignore: It tells GitHub what files to ignore when committing to the GitHub repository. For more info, check out https://www.bmc.com/blogs/gitignore/
+
+.gradle file: It's a type of file that allows you to build the robot code. For more info, check out https://fileinfo.com/extension/gradle
+
+.bat file: It's a file exclusive to Windows that has commands that run in Command Prompt. For more info, check out https://www.windowscentral.com/how-create-and-run-batch-file-windows-10
