@@ -1,6 +1,9 @@
 1 - Java Course: https://www.youtube.com/watch?v=GoXwIVyNvX0
+
 2 - Lambda Expressions in Java: https://www.youtube.com/watch?v=VLTEPWkEhsg
+
 3 - JSON Crash Course: https://www.youtube.com/watch?v=GpOO5iKzOmY
+
 3 - Gradle Tutorial: https://www.youtube.com/watch?v=-dtcEMLNmn0
 
 Note that these sources may not be the best considering they're YouTube videos. JSON and Gradle have the same number to the left of it because you can take any one of these first. You don't have to look at any of these sources as we'll cover important concepts during the 2022-2023 season but you can still look at them to get a headstart.
