@@ -12,6 +12,6 @@ Dashboard: A piece of software that shows information about the robot. For more 
 
 Factory: Code where you set up and create instances of the components into subsystems.
 
-Utility: Other things that are needed for the code. (Don't know)
+Utility: Other things that are needed for the code. (Don't really know)
 
 Vendor Deps: 
