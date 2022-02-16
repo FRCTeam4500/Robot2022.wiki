@@ -18,4 +18,4 @@ Utility: Other things that are needed for the code. (Don't really know)
 Vendor Deps: 
 
 ## Specific Files
-.gitignore: 
+.gitignore: It tells GitHub what files to ignore when committing to the GitHub repository.
