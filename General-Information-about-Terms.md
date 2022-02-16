@@ -1,0 +1,11 @@
+Subsystem: The different parts of a robot (ex: Arm, Swerve, etc.) For more info, check out https://docs.wpilib.org/en/stable/docs/software/commandbased/subsystems.html
+
+Command: They're things that perform functions. For more info, check out https://docs.wpilib.org/en/stable/docs/software/commandbased/commands.html
+
+Component: They're the hardware and software that make up the subsystems (ex: Motor, code that sets the angle, etc.)
+
+Container: A container for subsystems and commands and where most of the set up for the robot is contained. For more info, check out https://docs.wpilib.org/en/stable/docs/software/commandbased/structuring-command-based-project.html
+
+Constants: An easier way to store variables so that we don't have to go all over the place to change the value of variables.
+
+Factory: Code where you assemble the components into a subsystem.
