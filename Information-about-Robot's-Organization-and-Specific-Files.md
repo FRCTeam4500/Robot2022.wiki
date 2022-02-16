@@ -1,4 +1,4 @@
-## Robot Organization
+### Robot Organization
 Subsystem: The different parts of a robot (ex: Arm, Swerve, etc.) For more info, check out https://docs.wpilib.org/en/stable/docs/software/commandbased/subsystems.html
 
 Command: They're things that perform functions. For more info, check out https://docs.wpilib.org/en/stable/docs/software/commandbased/commands.html
@@ -17,5 +17,5 @@ Utility: Other things that are needed for the code. (Don't really know)
 
 Vendor Deps: 
 
-## Specific Files
+### Specific Files
 .gitignore: It tells GitHub what files to ignore when committing to the GitHub repository.
