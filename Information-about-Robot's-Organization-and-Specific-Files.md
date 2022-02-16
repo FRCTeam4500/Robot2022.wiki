@@ -13,9 +13,9 @@ Dashboard: A piece of software that shows information about the robot. For more 
 
 Factory: Code where you set up and create instances of the components into subsystems.
 
-Utility: Other things that are needed for the code. (Don't really know)
+Utility: Other things that are needed for the code that don't fit in anywhere else.
 
-Vendor Deps: 
+Vendor Deps: Libraries for hardware.
 
 ## Specific Files
 .gitignore: It tells GitHub what files to ignore when committing to the GitHub repository. For more info, check out https://www.bmc.com/blogs/gitignore/
