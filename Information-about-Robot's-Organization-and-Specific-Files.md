@@ -15,7 +15,7 @@ Factory: Code where you set up and create instances of the components into subsy
 
 Utility: Other things that are needed for the code that don't fit in anywhere else.
 
-Vendor Deps: Libraries for hardware.
+Vendor Deps: Libraries for hardware. They consist of json files.
 
 ## Specific Files
 .gitignore: It tells GitHub what files to ignore when committing to the GitHub repository. For more info, check out https://www.bmc.com/blogs/gitignore/
@@ -23,3 +23,5 @@ Vendor Deps: Libraries for hardware.
 .gradle file: It's a type of file that allows you to build the robot code. For more info, check out https://fileinfo.com/extension/gradle
 
 .bat file: It's a file exclusive to Windows that has commands that run in Command Prompt. For more info, check out https://www.windowscentral.com/how-create-and-run-batch-file-windows-10
+
+.json file: For more info, check out https://www.youtube.com/watch?v=GpOO5iKzOmY
