@@ -10,5 +10,8 @@ Constants: An easier way to store variables so that we don't have to go all over
 
 Dashboard: A piece of software that shows information about the robot. For more info, check out: https://docs.wpilib.org/en/stable/docs/software/dashboards/smartdashboard/smartdashboard-intro.html
 
-Factory: Code where you assemble the components into a subsystem.
+Factory: Code where you set up and create instances of the components into subsystems.
 
+Utility: Other things that are needed for the code. (Don't know)
+
+Vendor Deps: 
