@@ -24,4 +24,4 @@ Vendor Deps: Libraries for hardware. They consist of json files.
 
 .bat file: It's a file exclusive to Windows that has commands that run in Command Prompt. For more info, check out https://www.windowscentral.com/how-create-and-run-batch-file-windows-10
 
-.json file: For more info, check out https://www.youtube.com/watch?v=GpOO5iKzOmY
+.json file: It's a file For more info, check out https://fileinfo.com/extension/json. To learn how to use them, check out the Learning Resources.
