@@ -6,4 +6,6 @@
 
 3 - Gradle Tutorial: https://www.youtube.com/watch?v=-dtcEMLNmn0
 
+4 - GitHub Tutorial: https://www.youtube.com/watch?v=RGOj5yH7evk
+
 Note that these sources may not be the best considering they're YouTube videos. JSON and Gradle have the same number to the left of it because you can take any one of these first. You don't have to look at any of these sources as we'll cover important concepts during the 2022-2023 season but you can still look at them to get a headstart.
