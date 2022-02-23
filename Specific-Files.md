@@ -1,5 +1,5 @@
 ## .gitignore
-.gitignore tells GitHub what files to ignore when committing to the GitHub repository. 
+.gitignore tells GitHub what files to ignore when committing to the GitHub repository. \n
 For more information, check out https://www.bmc.com/blogs/gitignore/
 
 ## .gradle 
