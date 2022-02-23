@@ -39,10 +39,21 @@ Limelight uses **HSV** thresholding:
    * Darkness
   
 ### [Hue Threshold](https://docs.limelightvision.io/en/latest/vision_pipeline_tuning.html#hue)
+The threshold of Hues the limelight will include. 60 being pure green, 0 being pure red, and 180 being pure red on the other side of the spectrum.  
+Reflective tape reflects the green limelight LED's but the reflection is a bright green or teal (60-90)
 
 ### [Saturation](https://docs.limelightvision.io/en/latest/vision_pipeline_tuning.html#saturation)
+Describes how "Pure" a color is. Ex: a neon green shirt would be a very **high** saturation, but dark grass would be a **low** saturation
 
 ### [Value](https://docs.limelightvision.io/en/latest/vision_pipeline_tuning.html#value)
+Describes how bright or dark a pixel is. **High** being dark, **Low** being bright.
+
+### [Erosion and Dilation](https://docs.limelightvision.io/en/latest/vision_pipeline_tuning.html#erosion-and-dilation)
+**Erosion:** Removes pixels from the edges of the detected areas.  
+This can help **separate** many small objects.
+
+**Dilation:** Adds pixels to the edges of the detected areas.  
+This can help **combine** many small objects.
   
 ## Resources:
 * [Limelight Tuning Documentation](https://docs.limelightvision.io/en/latest/vision_pipeline_tuning.html)
