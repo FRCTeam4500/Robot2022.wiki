@@ -53,7 +53,9 @@ Describes how bright or dark a pixel is. **High** being dark, **Low** being brig
 This can help **separate** many small objects.
 
 **Dilation:** Adds pixels to the edges of the detected areas.  
-This can help **combine** many small objects.
+This can help **combine** many small objects. 
   
+<img height="400" src="https://thumbs.gfycat.com/PastBouncyGnat-size_restricted.gif">  
+
 ## Resources:
 * [Limelight Tuning Documentation](https://docs.limelightvision.io/en/latest/vision_pipeline_tuning.html)
