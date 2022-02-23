@@ -1,1 +1,48 @@
 # Limelight
+
+## [Input](https://docs.limelightvision.io/en/latest/vision_pipeline_tuning.html)
+
+### [Resolution](https://docs.limelightvision.io/en/latest/vision_pipeline_tuning.html#resolution-zoom)
+High Resolution = 960 x 720 @ 22 fps  
+Low Resolution  = 320 x 240 @ 90 fps  
+  
+High Resolution is reserved for small targets and slow-moving robots/objects. Because of the low framerate, fast objects or a fast-moving camera will create large amounts of motion blur and cause large inconsistencies in tracking.  
+
+Low Resolution is reserved for detectable "large" targets. The advantage of a lower resolution is a higher framerate. This higher framerate eliminates a large amount of motion blur. The minimal amount of motion blur is useful for fast-moving applications such as turrets.
+  
+### [Exposure](https://docs.limelightvision.io/en/latest/vision_pipeline_tuning.html#exposure)
+Exposure should be **Low** in order to reduce the amount of shutter on the camera. This means that the camera is taking in light for a shorter amount of time in order to reduce **blur** and **noise**.  
+  
+**Blur** is when the camera is taking in light but the light that is coming in changes colors before the end of the shutter. The pixel that is being detected changes colors before it is locked in as an image. Bringing exposure down reduces the amount of time that the sensor is exposed to the light which reduces the amount of time that the color being detected by the sensor could change.  
+  
+**Noise** is when the frame is exposed for too long and prevalent(bright) colors overtake the image. The bright lights begin to "bleed" into the sensors around the object.
+
+<img height="400" src="https://thumbs.gfycat.com/IlliterateRemoteIberianmole-size_restricted.gif">  
+
+### [Black Level Offset](https://docs.limelightvision.io/en/latest/vision_pipeline_tuning.html#black-level-offset)  
+BLO (Black Level Offset) darkens the image. This feature exists in order to attempt to eliminate interference from bright arena lights. This setting darkens the bright parts of the image.  
+  
+<img height="400" src="https://thumbs.gfycat.com/SeparateFatHedgehog-size_restricted.gif">  
+  
+### [Red Balance & Blue Balance](https://docs.limelightvision.io/en/latest/vision_pipeline_tuning.html#red-balance-blue-balance)
+Don't mess with these... You can, all it does is change the intensity of red or blue in the image. It is recommended that you leave this on default.
+  
+
+
+## [Threshold](https://docs.limelightvision.io/en/latest/vision_pipeline_tuning.html#thresholding-tab)  
+Limelight uses **HSV** thresholding:
+ * **H**ue
+   * Color
+ * **S**aturation
+   * Purity, how close to pure Red, Green, or Blue
+ * **V**alue
+   * Darkness
+  
+### [Hue Threshold](https://docs.limelightvision.io/en/latest/vision_pipeline_tuning.html#hue)
+
+### [Saturation](https://docs.limelightvision.io/en/latest/vision_pipeline_tuning.html#saturation)
+
+### [Value](https://docs.limelightvision.io/en/latest/vision_pipeline_tuning.html#value)
+  
+## Resources:
+* [Limelight Tuning Documentation](https://docs.limelightvision.io/en/latest/vision_pipeline_tuning.html)
