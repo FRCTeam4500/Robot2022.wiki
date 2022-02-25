@@ -57,5 +57,11 @@ This can help **combine** many small objects.
   
 <img height="400" src="https://thumbs.gfycat.com/PastBouncyGnat-size_restricted.gif">  
 
+### [Sort Mode](https://docs.limelightvision.io/en/latest/vision_pipeline_tuning.html#sort-mode)
+Defines which target will be prioritized look into if this has anything to do with smart grouping
+
 ## Resources:
-* [Limelight Tuning Documentation](https://docs.limelightvision.io/en/latest/vision_pipeline_tuning.html)
+* [Limelight Tuning Documentation](https://docs.limelightvision.io/en/latest/vision_pipeline_tuning.html)  
+
+<!-- these are random comments not on the page -->
+<!-- https://frc4500.slack.com/archives/C7R6BCGAY/p1645565812701549 just a link to the message I need for reference -->
