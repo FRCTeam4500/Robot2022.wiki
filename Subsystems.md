@@ -66,4 +66,10 @@ Defines which target will be prioritized look into if this has anything to do wi
 <!-- these are random comments not on the page -->
 <!-- https://frc4500.slack.com/archives/C7R6BCGAY/p1645565812701549 just a link to the message I need for reference -->
 
-# Autonomous Methods
+# Autonomous
+
+## Routines
+
+The Rotation2d class allows you to define a rotation in a 2d coordinate frame represented by a point on the unit circle.
+
+The SequentialCommandGroup class allows you to group commands so that you run a list of commands in sequence.
