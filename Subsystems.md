@@ -66,10 +66,14 @@ Defines which target will be prioritized look into if this has anything to do wi
 <!-- these are random comments not on the page -->
 <!-- https://frc4500.slack.com/archives/C7R6BCGAY/p1645565812701549 just a link to the message I need for reference -->
 
-# Autonomous
+# Autonomous specific lines of code
 
 ## Routines
 
-The Rotation2d class allows you to define a rotation in a 2d coordinate frame represented by a point on the unit circle.
+Routines are the entire autonomous path for a game.
 
-The SequentialCommandGroup class allows you to group commands so that you run a list of commands in sequence.
+### ConsoleAuto is the auto path where the robot goes to the console (the area where the human player is)
+
+## Sub-routines
+
+A sub-routine is a portion of a routine (ex: moving from one point to another).
