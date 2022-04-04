@@ -76,6 +76,10 @@ Routines are the entire autonomous path for a game.
 
 ConsoleAuto extends SequentialCommandGroup because the ConsoleAuto path is just a sequential command group.
 
+All of the ConsoleAuto code is in a constructor because we don't want to have to call a method in order to run the code. By using a constructor, the code can be run as soon as an instance of the class is made.
+
+ConsoleAuto 
+
 ## Sub-routines
 
 A sub-routine is a portion of a routine (ex: moving from one point to another).
