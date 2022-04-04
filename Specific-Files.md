@@ -11,6 +11,6 @@ a .bat file is a file exclusive to Windows that runs commands in the Windows She
 For more info, check out https://www.windowscentral.com/how-create-and-run-batch-file-windows-10
 
 ## .json
-a .jason is a file that contains text  
+a .json is a file that contains text  
 For more info, check out https://fileinfo.com/extension/json.  
 To learn how to use them, check out the [Learning Resources](https://github.com/FRCTeam4500/Robot2022/wiki/Learning-Resources#basic-information).
