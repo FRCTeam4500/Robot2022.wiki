@@ -14,4 +14,4 @@ Note that these sources may not be the best considering they're YouTube videos. 
 
 ## Robot-Specific Information
 
-* Limelight Tuning Documentation: 
+* Limelight Tuning Documentation (Getting started pages): https://docs.limelightvision.io/en/latest/vision_pipeline_tuning.html 
