@@ -1,1 +1,1 @@
-1. 
+### If you have any questions about the code at any point during the season, please put them here and someone will answer them.
