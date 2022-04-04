@@ -74,6 +74,8 @@ Routines are the entire autonomous path for a game.
 
 ### ConsoleAuto is the auto path where the robot goes to the console (the area where the human player is)
 
+ConsoleAuto extends SequentialCommandGroup because the ConsoleAuto path is just a sequential command group.
+
 ## Sub-routines
 
 A sub-routine is a portion of a routine (ex: moving from one point to another).
