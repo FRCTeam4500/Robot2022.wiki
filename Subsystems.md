@@ -78,7 +78,7 @@ ConsoleAuto extends SequentialCommandGroup because the ConsoleAuto path is just 
 
 All of the ConsoleAuto code is in a constructor because we don't want to have to call a method in order to run the code. By using a constructor, the code can be run as soon as an instance of the class is made.
 
-ConsoleAuto 
+ConsoleAuto will take in all the subsystems of the robot that it needs to run the autonomous routine within its parameters.
 
 ## Sub-routines
 
