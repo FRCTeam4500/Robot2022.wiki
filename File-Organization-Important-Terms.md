@@ -3,7 +3,7 @@ The different parts of a robot (ex: Arm, Swerve, etc.)
 For more info, check out https://docs.wpilib.org/en/stable/docs/software/commandbased/subsystems.html
 
 ## Command  
-They're things that perform functions.  
+They're things that perform functions/do things. 
 For more info, check out https://docs.wpilib.org/en/stable/docs/software/commandbased/commands.html
 
 ## Component  
