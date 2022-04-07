@@ -78,7 +78,15 @@ ConsoleAuto extends SequentialCommandGroup because the ConsoleAuto path is just 
 
 All of the ConsoleAuto code is in a constructor because we don't want to have to call a method in order to run the code. By using a constructor, the code can be run as soon as an instance of the class is made.
 
-ConsoleAuto will take in all the subsystems of the robot that it needs to run the autonomous routine within its parameters.
+ConsoleAuto will take in all the subsystems of the robot that it needs to run the autonomous routine which are taken in through the parameters of the constructor.
+
+# TODO: Add note about what the initialRotationOffset does.
+
+Within the ConsoleAuto constructor, a bunch of commands are added in order to run the sub-routines FirstBall, TriangleSecondPart, ConsoleThirdPart, and ResetRobot. These sub-routines take in all the subsystems needed for auto.
+
+### TODO: After looking at sub-routines, state what FirstBallAuto does.
+
+FirstBallAuto.java is structured the exact same way as ConsoleAuto.java except with different commands.
 
 ## Sub-routines
 
