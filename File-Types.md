@@ -4,6 +4,7 @@ For more information, check out https://www.bmc.com/blogs/gitignore/
 
 ## .gradle 
 .gradle is a type of file that allows you to build the robot code.  
+gradle is the program that is used to build, compile, and run java  
 For more info, check out https://fileinfo.com/extension/gradle
 
 ## .bat 
