@@ -80,14 +80,37 @@ All of the ConsoleAuto code is in a constructor because we don't want to have to
 
 ConsoleAuto will take in all the subsystems of the robot that it needs to run the autonomous routine which are taken in through the parameters of the constructor.
 
-# TODO: Add note about what the initialRotationOffset does.
+TODO: Add note about what the initialRotationOffset does.
 
 Within the ConsoleAuto constructor, a bunch of commands are added in order to run the sub-routines FirstBall, TriangleSecondPart, ConsoleThirdPart, and ResetRobot. These sub-routines take in all the subsystems needed for auto.
 
 ### TODO: After looking at sub-routines, state what FirstBallAuto does.
 
-FirstBallAuto.java is structured the exact same way as ConsoleAuto.java except with different commands.
+FirstBallAuto.java and all the other routines are structured the exact same way as ConsoleAuto.java except with different commands. The commands it has are FirstBall and ResetRobot.
+
+### TODO: State what SecondBallAuto does.
+
+SecondBallAuto has the commands of SecondBallDirect and ResetRobot.
+
+### TODO: State what SecondBallConsole does.
+
+SecondBallConsole has the commands of SecondBallDirect, ConsoleThirdPart, and ResetRobot.
+
+### TODO: State what ThirdBallAuto does.
+
+ThirdBallAuto has the commands of ThirdBall and ResetRobot.
+
+### TODO: State what TriangleAuto does.
+
+TriangleAuto has the commands of FirstBall, TriangleSecondPart, and ResetRobot.
 
 ## Sub-routines
 
 A sub-routine is a portion of a routine (ex: moving from one point to another).
+
+### ConsoleThirdPart
+
+ConsoleThirdPart extends SequentialCommandGroup because all of the sub-routines are a group of commands that happen in sequence. Therefore, all of the sub-routines will extend SequentialCommandGroup. 
+
+In the constructor, we are going to continue to put the subsystems as parameters in order to be able to use them in the sub-routine. This will also happen in all of the sub-routines.
+
