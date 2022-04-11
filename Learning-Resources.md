@@ -4,6 +4,8 @@
 
 * Lambda Expressions in Java: https://www.youtube.com/watch?v=VLTEPWkEhsg
 
+* Errors and Exceptions Handling in Java: 
+
 * JSON Crash Course: https://www.youtube.com/watch?v=GpOO5iKzOmY
 
 * Gradle Tutorial: https://www.youtube.com/watch?v=-dtcEMLNmn0
